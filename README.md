@@ -1,34 +1,18 @@
-<div align="right">
+# C++ 课程设计：职工管理与通讯录
 
-**[English](README.md)** · [简体中文](README.zh-CN.md)
+我把学习 C++ 时完成的两个课程设计放在这里，用控制台菜单练习类的拆分、对象管理、查询和文件读写。
 
-</div>
+## 从这里开始
 
-# cpp-course-designs
+| 文件或目录 | 内容 |
+| --- | --- |
+| [职工管理系统/职工管理系统.sln](%E8%81%8C%E5%B7%A5%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F/%E8%81%8C%E5%B7%A5%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.sln) | 职工管理系统解决方案 |
+| [通讯录管路系统/通讯录管路系统.sln](%E9%80%9A%E8%AE%AF%E5%BD%95%E7%AE%A1%E8%B7%AF%E7%B3%BB%E7%BB%9F/%E9%80%9A%E8%AE%AF%E5%BD%95%E7%AE%A1%E8%B7%AF%E7%B3%BB%E7%BB%9F.sln) | 通讯录解决方案 |
 
-Two C++ course projects — a staff management system and an address book.
+## 使用方法
 
-<sub>C++ · Visual Studio projects</sub>
+在安装了 C++ 桌面开发工具的 Visual Studio 中打开对应 .sln，选择可用的工具集后编译运行。两个项目各自独立，按控制台菜单操作。
 
----
+## 当前状态
 
-## The two projects
-
-| Project | What it does |
-|---|---|
-| 职工管理系统 (staff management) | records, search, sort, file persistence |
-| 通讯录管路系统 (address book) | contacts, grouping, lookup |
-
-Both are console applications built as coursework: classes per entity, a menu loop, and persistence to a local file.
-
-## Note
-
-Kept as written, including the original project folder names. Renaming them would break the `.sln` and `.vcxproj` paths that Visual Studio resolves relative to the directory.
-
-## Building
-
-Open the `.sln` in Visual Studio and build.
-
-## License
-
-MIT
+这里保留我当时的工程组织和目录拼写，包括“通讯录管路系统”。现有路径与解决方案引用对应，使用时请连同工程文件一起下载。
